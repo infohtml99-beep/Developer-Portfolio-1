@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solodev — Full‑Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="loader">
+  <div class="loader-mark">SOLODEV.DEV</div>
+  <div class="loader-bar-track"><div class="loader-bar" id="loaderBar"></div></div>
+  <div class="loader-pct" id="loaderPct">0%</div>
+</div>
+
+<header id="siteHeader">
+  <div class="logo"><span class="dot"></span>solodev</div>
+  <nav>
+    <ul id="navList">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#experience" class="nav-link">Journey</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</header>
+
+<section class="hero" id="home">
+  <div class="blob blob-1" data-speed="0.15"></div>
+  <div class="blob blob-2" data-speed="0.25"></div>
+  <div class="blob blob-3" data-speed="0.35"></div>
+
+  <div class="eyebrow">Full‑Stack Developer · Chiang Mai, TH</div>
+  <h1>สร้างเว็บแอปที่<span class="grad-text"> ใช้งานได้จริง</span><br>และดูดีในทุกหน้าจอ</h1>
+  <p>รับพัฒนาเว็บแอปพลิเคชันตั้งแต่ระบบหลังบ้านที่ซับซ้อนไปจนถึงหน้าร้านที่เคลื่อนไหวลื่นไหล เน้นโค้ดสะอาด ประสิทธิภาพสูง และประสบการณ์ผู้ใช้ที่ตอบโจทย์</p>
+  <div class="hero-cta">
+    <a href="#projects" class="btn btn-primary">ดูผลงาน →</a>
+    <a href="#contact" class="btn btn-ghost">ติดต่อร่วมงาน</a>
+  </div>
+
+  <div class="terminal">
+    <div class="terminal-head"><span></span><span></span><span></span></div>
+    <div class="terminal-body">
+      <div class="line"><span class="prompt">$</span> whoami</div>
+      <div class="line out">solodev — react · node · ux engineering</div>
+      <div class="line"><span class="prompt">$</span> status</div>
+      <div class="line out">available for freelance projects<span class="caret"></span></div>
+       <div>
+        <img src="/pic.jpg" alt="hero" class="hero-pic">
+       </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">SCROLL<br>↓</div>
+</section>
+
+<section id="about">
+  <div class="section-head reveal">
+    <div class="section-num">01 · About</div>
+    <h2 class="section-title">นักพัฒนาที่ใส่ใจทั้งฟังก์ชันและดีเทล</h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-photo reveal"></div>
+    <div class="about-text reveal">
+      <p>ผมเป็นนักพัฒนาเว็บอิสระที่ถนัดงาน <strong>Frontend</strong> เป็นหลัก แต่ดูแลงาน <strong>Backend</strong> และการต่อ API ได้ครบวงจร ชอบทำงานที่ต้องคิดทั้งเรื่องระบบและเรื่องความรู้สึกตอนใช้งานจริงไปพร้อมกัน</p>
+      <p>ผลงานที่ผ่านมาเน้นเว็บแอปสำหรับตลาดไทยโดยเฉพาะ ตั้งแต่ระบบจัดการพัสดุที่ต้องทำงานเร็วหน้างานจริง ไปจนถึงหน้าร้านดิจิทัลที่ต้องดึงดูดสายตาและสร้างความเชื่อมั่นให้ผู้ใช้</p>
+      <div class="stat-row">
+        <div class="stat"><b>10+</b><span>โปรเจกต์ที่ส่งมอบ</span></div>
+        <div class="stat"><b>3</b><span>ปีประสบการณ์</span></div>
+        <div class="stat"><b>95</b><span>Lighthouse เฉลี่ย</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-head reveal">
+    <div class="section-num">02 · Skills</div>
+    <h2 class="section-title">เครื่องมือที่ใช้ทำงานประจำ</h2>
+    <p class="section-sub">เลือกใช้เทคโนโลยีตามโจทย์งาน ไม่ยึดติดสแตกเดียว เน้นความเสถียรและความเร็วในการส่งมอบ</p>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card glass reveal">
+      <h3>Frontend</h3>
+      <div class="tag-row">
+        <span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">Tailwind</span><span class="tag">HTML/CSS</span><span class="tag">Framer Motion</span>
+      </div>
+    </div>
+    <div class="skill-card glass reveal">
+      <h3>Backend</h3>
+      <div class="tag-row">
+        <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">REST API</span><span class="tag">Firebase</span><span class="tag">MongoDB</span>
+      </div>
+    </div>
+    <div class="skill-card glass reveal">
+      <h3>Tools & Workflow</h3>
+      <div class="tag-row">
+        <span class="tag">Git</span><span class="tag">Figma</span><span class="tag">Vite</span><span class="tag">Vercel</span><span class="tag">Lighthouse</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-head reveal">
+    <div class="section-num">03 · Featured Projects</div>
+    <h2 class="section-title">ผลงานที่ภูมิใจนำเสนอ</h2>
+    <p class="section-sub">คัดเลือกจากโปรเจกต์จริงที่ออกแบบและพัฒนาเอง ตั้งแต่ต้นจนจบ</p>
+  </div>
+
+  <div class="filter-row reveal">
+    <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+    <button class="filter-btn" data-filter="webapp">Web App</button>
+    <button class="filter-btn" data-filter="ecommerce">E‑commerce</button>
+    <button class="filter-btn" data-filter="ui">UI/UX</button>
+  </div>
+
+  <div class="project-grid">
+    <div class="project-card glass p1 reveal" data-cat="webapp">
+      <div class="project-thumb">EXPRESS CENTER — PARCEL SCAN</div>
+      <div class="project-body">
+        <div class="project-tags"><span>React</span><span>Web Audio API</span><span>localStorage</span></div>
+        <h3>ระบบสแกนรับพัสดุ (Express Center)</h3>
+        <p>ระบบรับสแกนพัสดุแบบเรียลไทม์ ตรวจจับขนส่งอัตโนมัติจากรูปแบบเลขพัสดุ พร้อมเสียงตอบรับและรองรับเครื่องสแกนบาร์โค้ด</p>
+        <div class="project-links"><a href="#">GitHub ↗</a><a href="#">Live Demo ↗</a></div>
+      </div>
+    </div>
+
+    <div class="project-card glass p2 reveal" data-cat="ecommerce">
+      <div class="project-thumb">NEXCARD — GAME TOP‑UP STORE</div>
+      <div class="project-body">
+        <div class="project-tags"><span>Canvas API</span><span>Animation</span><span>Modal Flow</span></div>
+        <h3>NEXCARD — หน้าร้านเติมเกม 3 มิติ</h3>
+        <p>เว็บสโตร์เติมเกมสไตล์อวกาศนีออน พร้อมพื้นหลังอนุภาคแบบ Canvas และระบบเติมเงินผ่านโมดัลที่ลื่นไหล</p>
+        <div class="project-links"><a href="#">GitHub ↗</a><a href="#">Live Demo ↗</a></div>
+      </div>
+    </div>
+
+    <div class="project-card glass p3 reveal" data-cat="webapp">
+      <div class="project-thumb">PARCEL TRACKER — FULL FLOW</div>
+      <div class="project-body">
+        <div class="project-tags"><span>React</span><span>Multi‑carrier</span><span>Dark UI</span></div>
+        <h3>ระบบจัดการพัสดุขาเข้า‑ขาออก</h3>
+        <p>ระบบติดตามพัสดุครบวงจร รองรับหลายขนส่ง (KEX, Flash, J&T, ไปรษณีย์ไทย) พร้อมลิงก์ติดตามสถานะอัตโนมัติ</p>
+        <div class="project-links"><a href="#">GitHub ↗</a><a href="#">Live Demo ↗</a></div>
+      </div>
+    </div>
+
+    <div class="project-card glass p4 reveal" data-cat="ui">
+      <div class="project-thumb">PORTFOLIO SYSTEM — THIS SITE</div>
+      <div class="project-body">
+        <div class="project-tags"><span>Glassmorphism</span><span>Scroll Reveal</span><span>Parallax</span></div>
+        <h3>เว็บพอร์ตโฟลิโอส่วนตัว</h3>
+        <p>เว็บไซต์แสดงผลงานที่เน้นแอนิเมชันขณะเลื่อนหน้า ดีไซน์แบบกระจกฝ้าและไล่เฉด ปรับให้ใช้งานได้ทุกขนาดหน้าจอ</p>
+        <div class="project-links"><a href="#">GitHub ↗</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="section-head reveal">
+    <div class="section-num">04 · Learning Journey</div>
+    <h2 class="section-title">เส้นทางการเรียนรู้และเติบโต</h2>
+    <p class="section-sub">ลำดับเหตุการณ์สำคัญตั้งแต่เริ่มต้นจนถึงปัจจุบัน</p>
+  </div>
+  <div class="timeline">
+    <div class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <div class="tl-date">2023 — เริ่มต้น</div>
+      <h3>เรียนรู้ HTML, CSS, JavaScript ด้วยตนเอง</h3>
+      <p>เริ่มจากการทำเว็บเพจง่ายๆ สู่การเข้าใจโครงสร้าง DOM และการจัดการอีเวนต์พื้นฐาน</p>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <div class="tl-date">2024 — ขยายสายงาน</div>
+      <h3>เจาะลึก React และงาน Freelance ชิ้นแรก</h3>
+      <p>เริ่มรับงานพัฒนาเว็บแอปให้ลูกค้าจริง ฝึกออกแบบ UI/UX ควบคู่กับการเขียนโค้ดที่ดูแลรักษาง่าย</p>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <div class="tl-date">2025 — เชี่ยวชาญเฉพาะทาง</div>
+      <h3>พัฒนาระบบสำหรับตลาดไทยโดยเฉพาะ</h3>
+      <p>สร้างระบบจัดการพัสดุและหน้าร้านดิจิทัลที่ต้องรองรับผู้ใช้งานจำนวนมากและทำงานเร็วหน้างานจริง</p>
+    </div>
+    <div class="tl-item reveal">
+      <div class="tl-dot"></div>
+      <div class="tl-date">2026 — ปัจจุบัน</div>
+      <h3>มุ่งสู่งานที่ผสาน UX และ Motion Design</h3>
+      <p>ศึกษาการทำแอนิเมชันและ Interactive Web เพิ่มเติม เพื่อยกระดับผลงานให้โดดเด่นทั้งด้านฟังก์ชันและความรู้สึก</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-head reveal">
+    <div class="section-num">05 · Contact</div>
+    <h2 class="section-title">มาคุยเรื่องโปรเจกต์กัน</h2>
+    <p class="section-sub">เปิดรับงานฟรีแลนซ์และความร่วมมือระยะยาว ทักมาได้ทุกช่องทาง</p>
+  </div>
+  <div class="contact-wrap">
+    <div class="contact-info reveal">
+      <p>ไม่ว่าจะเป็นเว็บแอปสำหรับธุรกิจ ระบบภายในองค์กร หรือเว็บไซต์ที่ต้องการความสวยงามเป็นพิเศษ ยินดีรับฟังโจทย์และให้คำแนะนำเบื้องต้นฟรี</p>
+      <div class="contact-links">
+        <a href="mailto:hello@solodev.dev"><span class="ic">@</span> hello@solodev.dev</a>
+        <a href="#"><span class="ic">GH</span> github.com/solodev</a>
+        <a href="https://line.me/ti/p/QYxJ3RdUCs"><span class="ic">LI</span> linkedin.com/in/solodev</a>
+        <a href="https://line.me/ti/p/QYxJ3RdUCs"><span class="ic">LN</span> Line: @solodev</a>
+      </div>
+    </div>
+    <form class="glass reveal" onsubmit="return false;">
+      <div class="field">
+        <label>ชื่อ</label>
+        <input type="text" placeholder="ชื่อของคุณ">
+      </div>
+      <div class="field">
+        <label>อีเมล</label>
+        <input type="email" placeholder="your123@gmail.com">
+      </div>
+      <div class="field">
+        <label>รายละเอียดโปรเจกต์</label>
+        <textarea placeholder="เล่าคร่าวๆ เกี่ยวกับโปรเจกต์ของคุณ..."></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">ส่งข้อความ →</button>
+    </form>
+  </div>
+</section>
+
+<footer>© 2026 SOLODEV.DEV — Designed & built with React‑style</footer>
+<script>
+  // ---------- Loading screen ----------
+  const loader = document.getElementById('loader');
+  const loaderBar = document.getElementById('loaderBar');
+  const loaderPct = document.getElementById('loaderPct');
+  let progress = 0;
+  const loadInterval = setInterval(() => {
+    progress += Math.random() * 18;
+    if (progress >= 100) {
+      progress = 100;
+      clearInterval(loadInterval);
+      setTimeout(() => loader.classList.add('hide'), 300);
+    }
+    loaderBar.style.width = progress + '%';
+    loaderPct.textContent = Math.floor(progress) + '%';
+  }, 180);
+
+  // ---------- Header scroll state ----------
+  const header = document.getElementById('siteHeader');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  // ---------- Mobile nav ----------
+  const navToggle = document.getElementById('navToggle');
+  const navList = document.getElementById('navList');
+  navToggle.addEventListener('click', () => navList.classList.toggle('open'));
+  navList.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navList.classList.remove('open')));
+
+  // ---------- Active nav link on scroll ----------
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-link');
+  const navObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(l => l.classList.remove('active'));
+        const active = document.querySelector('.nav-link[href="#' + entry.target.id + '"]');
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-40% 0px -50% 0px' });
+  sections.forEach(s => navObserver.observe(s));
+
+  // ---------- Scroll reveal ----------
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('in'), i * 60 % 240);
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  // ---------- Hero parallax blobs ----------
+  const blobs = document.querySelectorAll('.blob');
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    blobs.forEach(b => {
+      const speed = parseFloat(b.dataset.speed);
+      b.style.transform = `translateY(${y * speed}px)`;
+    });
+  });
+  document.querySelector('.hero').addEventListener('mousemove', (e) => {
+    const { innerWidth: w, innerHeight: h } = window;
+    const x = (e.clientX / w - 0.5) * 30;
+    const y = (e.clientY / h - 0.5) * 30;
+    blobs.forEach((b, i) => {
+      b.style.marginLeft = `${x * (i + 1) * 0.3}px`;
+      b.style.marginTop = `${y * (i + 1) * 0.3}px`;
+    });
+  });
+
+  // ---------- Project filter ----------
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      projectCards.forEach(card => {
+        const match = filter === 'all' || card.dataset.cat === filter;
+        card.classList.toggle('hide', !match);
+      });
+    });
+  });
+</script>
+</body>
+</html>

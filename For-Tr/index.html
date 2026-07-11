@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tw-elements/dist/css/index.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrap">
+  <h2 class="sr-only">ระบบเก็บแต้มลูกค้า 3 ซ่อง</h2>
+  <div class="header">
+    <span class="header-title">ระบบเก็บแต้มลูกค้า</span>
+    <span class="date-badge" id="date-label"></span>
+  </div>
+
+  <div class="booths" id="booths-container"></div>
+
+  <div class="log-section">
+    <div class="log-title">ประวัติแต้มวันนี้</div>
+    <div class="summary-row" id="summary-row"></div>
+    <div class="log-list" id="log-list">
+      <div class="empty-log">ยังไม่มีการกดแต้ม</div>
+    </div>
+    <div class="footer-row">
+      <button class="btn-reset" onclick="resetAll()">รีเซ็ตทั้งหมด</button>
+    </div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/tw-elements/dist/js/index.min.js"></script>
+<script src="app.js"></script>
+    
+</body>
+</html>
